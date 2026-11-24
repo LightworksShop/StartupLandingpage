@@ -5,6 +5,11 @@
   "description": "Smartwerk website and independent marketing backend",
   "main": "server.js",
   "scripts": {
+    "demo:import": "node scripts/demos.mjs import",
+    "demo:list": "node scripts/demos.mjs list",
+    "demo:deploy": "node scripts/deploy-demo.mjs",
+    "demo:build:fidelus": "node demos/sources/fidelus-consulting/build.mjs",
+    "test:demos": "node --test tests/demos.test.mjs",
     "start": "node --import tsx server.js",
     "dev": "node --import tsx server.js",
     "build:marketing": "node marketing/scripts/build.mjs",

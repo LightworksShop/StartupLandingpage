@@ -5,6 +5,7 @@ const helmet = require("helmet");
 const compression = require("compression");
 const rateLimit = require("express-rate-limit");
 const path = require("path");
+const { createDemoRouter } = require("./lib/demo-router.cjs");
 const { mountMarketing } = require("./marketing/server/index.ts");
 
 dotenv.config();
@@ -23,6 +24,8 @@ const cspConnectSrc = ["'self'", ...allowedOrigins];
 app.set("trust proxy", Number(process.env.TRUST_PROXY_HOPS || 0));
 
 app.use(compression());
+// Standalone HTML demos carry their own inline styles/scripts, like Nginx artifacts.
+app.use("/demos", createDemoRouter(path.join(rootDir, "demos", "public")));
 app.use(
   helmet({
     crossOriginResourcePolicy: false,

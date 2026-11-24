@@ -5,3 +5,8 @@ node_modules
 marketing/dist/
 marketing/var/
 *.tsbuildinfo
+
+demos/.import.lock
+demos/.incoming-*
+demos/.previous-*
+demos/.registry-*.tmp
