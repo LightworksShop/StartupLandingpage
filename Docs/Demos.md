@@ -63,3 +63,5 @@ npm run demo:deploy -- 6206f7424921145f03311160c878544d
 ```
 
 Der Build benötigt ausschließlich Node.js und aktualisiert die registrierte Demo unter ihrem bestehenden Code. Autorenquelle und Systemvorlagen bleiben außerhalb des öffentlichen Verzeichnisses.
+
+`npm run test:demo:fidelus` prüft in Google Chrome, dass die Tab-Leiste des dargestellten Systems den Assistenten in keiner überlappenden Szene verdeckt. Standardpfad ist Google Chrome unter macOS; alternativ `CHROME_BIN` setzen. Die Systemansicht ist dafür in einer eigenen CSS-Stapelebene eingeschlossen.
